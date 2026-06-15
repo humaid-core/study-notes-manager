@@ -1,0 +1,19 @@
+<%- include("../partials/navbar") %>
+
+<% if (trackNotes.length === 0) { %>
+<h2>Nothing to see here</h2>
+<% } else { %>
+
+  <% trackNotes.forEach(note => { %>
+
+  <h1><%= note.title %></h1>
+  <h2><%= note.subject %></h2>
+  <p><%= note.content %></p>
+
+  <a href="/edit/<%= note.id %>"><button name="edit" id="edit-button">Edit</button></a>
+  <a href="/delete/<%= note.id %>"><button name="delete" id="delete-button">Delete</button></a>
+
+<% }) %>
+  <% } %>
+
+<%-include("../partials/footer") %>

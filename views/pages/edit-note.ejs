@@ -1,0 +1,36 @@
+<%- include("../partials/navbar") %>
+
+<form action="/edit/<%= id %>" method="post">
+  <label for="title">Title</label>
+
+  <input
+    type="text"
+    name="input-title"
+    value="<%= title %>"
+    required
+  />
+
+  <label for="subject">Subject:</label>
+
+  <select name="subjects" id="subjects" required>
+  <option value="Physics" <%= subject === "Physics" ? "selected" : "" %>>
+    Physics
+  </option>
+
+  <option value="Chemistry" <%= subject === "Chemistry" ? "selected" : "" %>>
+    Chemistry
+  </option>
+
+  <option value="Maths" <%= subject === "Maths" ? "selected" : "" %>>
+    Maths
+  </option>
+</select>
+
+  <label for="content">Content</label>
+
+  <textarea name="content" required><%= content %></textarea>
+
+  <input type="submit" id="submit-button" />
+</form>
+
+<%- include("../partials/footer") %>

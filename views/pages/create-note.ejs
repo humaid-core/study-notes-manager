@@ -1,0 +1,22 @@
+<%- include("../partials/navbar") %>
+
+<form action="/" method="post">
+  <label for="title">Title</label>
+  <input type="text" name="input-title" required />
+
+  <label for="subject">Subject:</label>
+
+  <select name="subjects" id="subjects" required>
+    <option value="" selected disabled>Choose your subject</option>
+    <option value="Physics">Physics</option>
+    <option value="Chemistry">Chemistry</option>
+    <option value="Maths">Maths</option>
+  </select>
+
+  <label for="Content">Content</label>
+  <textarea name="content" required></textarea>
+
+  <input type="submit" id="submit-button" />
+</form>
+
+<%- include("../partials/footer") %>

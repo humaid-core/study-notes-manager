@@ -1,0 +1,113 @@
+📌color palette
+Primary: #2563EB
+Background: #FFFFFF
+Text: #111827
+Secondary Text: #6B7280
+Borders: #E5E7EB
+Accent Hover: #1D4ED8
+
+### `#2563EB` — Primary Blue
+
+Use for:
+
+* `+ New Note` button
+* Active nav link
+* Links
+* Focus states
+* Important highlights
+
+Purpose:
+👉 User ka attention attract karna.
+
+---
+
+### `#FFFFFF` — Background White
+
+Use for:
+
+* Entire page background
+* Navbar background
+* Forms background
+* Cards (optional)
+
+Purpose:
+👉 Clean, spacious, premium feel.
+
+---
+
+### `#111827` — Main Text
+
+Use for:
+
+* Logo text
+* Headings
+* Note titles
+* Main content
+
+Purpose:
+👉 Maximum readability.
+
+---
+
+### `#6B7280` — Secondary Text
+
+Use for:
+
+* Category labels
+* Note preview text
+* Descriptions
+* Footer text
+* Placeholder text
+
+Purpose:
+👉 Important hai, but not the main focus.
+
+---
+
+### `#E5E7EB` — Borders
+
+Use for:
+
+* Card borders
+* Input borders
+* Navbar bottom border
+* Dividers
+
+Purpose:
+👉 Structure create karna without looking heavy.
+
+---
+
+### `#1D4ED8` — Hover Blue
+
+Use for:
+
+* Button hover
+* Link hover
+* Active interactions
+
+Example:
+
+Normal Button:
+#2563EB
+Hover:
+#1D4ED8
+
+Purpose:
+👉 User ko feedback dena ki element interactive hai.
+
+---
+
+Quick Visual Hierarchy
+
+#111827  → Most Important
+#2563EB  → Action / CTA
+#6B7280  → Less Important
+#E5E7EB  → Structure
+#FFFFFF  → Space / Cleanliness
+#1D4ED8  → Interaction
+
+📌font family
+inter
+
+
