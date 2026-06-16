@@ -1,10 +1,31 @@
 <%- include("../partials/navbar") %>
 
-<% if (trackNotes.length === 0) { %>
+<form action="/" method="get">
+  <input
+    type="text"
+    name="search"
+    placeholder="Search notes..."
+  />
+
+  <button type="submit">Search</button>
+
+</form>
+
+<form id="filter-form" method="get">
+  <select name="subject" id="subject-filter">
+    <option value="">All Subjects</option>
+    <option value="Physics">Physics</option>
+    <option value="Chemistry">Chemistry</option>
+    <option value="Maths">Maths</option>
+  </select>
+</form>
+
+
+<% if (notesToShow.length === 0) { %>
 <h2>Nothing to see here</h2>
 <% } else { %>
 
-  <% trackNotes.forEach(note => { %>
+  <% notesToShow.forEach(note => { %>
 
   <h1><%= note.title %></h1>
   <h2><%= note.subject %></h2>
@@ -17,3 +38,5 @@
   <% } %>
 
 <%-include("../partials/footer") %>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="/js/home.js"></script>

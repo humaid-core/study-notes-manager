@@ -110,4 +110,12 @@ Quick Visual Hierarchy
 📌font family
 inter
 
+Search Notes
+Filter by Subject
+Character Count
+Created Date
+Updated Date
+Empty State
+Better UI
+
 

@@ -8,8 +8,28 @@ app.use(express.static("public"));
 app.use(bodyParser.urlencoded({ extended: true }));
 
 app.get("/", (req, res) => {
+  const searchTerm = req.query.search;
+  const subToFilter = req.query.subject;
+
+  let notesToShow = trackNotes;
+
+  if (searchTerm) {
+    notesToShow = trackNotes.filter(
+      (element) =>
+        element.title.toLowerCase().includes(searchTerm.toLowerCase()) ||
+        element.subject.toLowerCase().includes(searchTerm.toLowerCase()) ||
+        element.content.toLowerCase().includes(searchTerm.toLowerCase()),
+    );
+  }
+
+  if (subToFilter) {
+    notesToShow = notesToShow.filter((element) => {
+      return element.subject === subToFilter;
+    });
+  }
+
   res.render("pages/home.ejs", {
-    trackNotes,
+    notesToShow,
   });
 });
 
